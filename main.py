@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Writes the entry line to /output/entry.txt."""
+"""
+Revision: README badges and bounty link added.
+Writes the entry line to /output/entry.txt."""
 import os
 
 LINE = 'Crispy Cheese Egg Toast (3 ingredients): bread, one egg, grated cheese. Butterless-toast the bread in a dry pan 1 minute, flip, crack the egg on top, scatter cheese, lid on 2 minutes until the white sets and edges crisp. Eat standing at the fridge like it was planned.'
